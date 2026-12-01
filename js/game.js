@@ -4,7 +4,7 @@
 const LEVEL_PRESETS = {
     padrao: { pairs: 4, silhouette: true, confirmation: 'auto', soundLimit: 'unlimited', timer: 'off' },
     intermediario: { pairs: 6, silhouette: true, confirmation: 'manual', soundLimit: '3', timer: 'off' },
-    avancado: { pairs: 8, silhouette: false, confirmation: 'manual', soundLimit: '2', timer: '10' }
+    avancado: { pairs: 8, silhouette: false, confirmation: 'manual', soundLimit: '1', timer: '10' }
 };
 
 let config = { ...LEVEL_PRESETS.intermediario, confirmation: 'auto', soundLimit: 'unlimited' };
