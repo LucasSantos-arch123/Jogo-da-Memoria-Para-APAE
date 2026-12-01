@@ -133,17 +133,17 @@ body {
    ========================================================================== */
 #gallery-screen {
     justify-content: flex-start;
-    padding: 20px;
+    padding: 24px;
     overflow-y: auto;
 }
 
 .gallery-header {
     width: 100%;
-    max-width: 1000px;
+    max-width: 1200px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
 }
 
 .gallery-header h2 {
@@ -158,26 +158,32 @@ body {
 
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 20px;
     width: 100%;
-    max-width: 1000px;
+    max-width: 1200px;
     margin: 0 auto;
-    padding-bottom: 20px;
+    padding-bottom: 24px;
 }
 
 .gallery-card {
-    background: #ffffff;
-    border-radius: 14px;
-    padding: 12px;
+    background: #1e2438;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 18px 14px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 12px;
     cursor: pointer;
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
-    transition: transform 0.15s;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    transition: transform 0.15s, background-color 0.15s, border-color 0.15s;
+}
+
+.gallery-card:hover {
+    background: #252d46;
+    border-color: rgba(243, 156, 18, 0.45);
 }
 
 .gallery-card:active {
@@ -185,14 +191,15 @@ body {
 }
 
 .gallery-card img {
-    width: 90px;
-    height: 90px;
+    width: 130px;
+    height: 130px;
     object-fit: contain;
 }
 
 .gallery-card span {
+    font-size: 1.1rem;
     font-weight: bold;
-    color: #1e293b;
+    color: #f8fafc;
 }
 
 /* ==========================================================================
