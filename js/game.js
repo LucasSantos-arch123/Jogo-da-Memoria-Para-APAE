@@ -335,11 +335,17 @@ function evaluateMatch() {
     const c2 = gameState.secondCard;
     const isMatch = c1.cardData.id === c2.cardData.id;
 
-    c2.card.classList.remove('show-silhouette');
-    c2.card.classList.add('flipped');
+    // Mantém a silhueta no modo automático; revela apenas na confirmação manual
+    if (config.confirmation === 'manual') {
+        c2.card.classList.remove('show-silhouette');
+        c2.card.classList.add('flipped');
+    }
 
     if (isMatch) {
         setTimeout(() => {
+            c2.card.classList.remove('show-silhouette');
+            c2.card.classList.add('flipped');
+
             c1.card.classList.add('collected');
             c2.card.classList.add('collected');
             c1.card.style.visibility = 'hidden';
